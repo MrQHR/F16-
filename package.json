@@ -1,0 +1,17 @@
+{
+  "name": "f16-music",
+  "version": "1.0.0",
+  "description": "F16 Music Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "discord.js": "^14.21.0",
+    "play-dl": "^1.9.7"
+  }
+}
